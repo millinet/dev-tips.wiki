@@ -1,15 +1,15 @@
-Git & GitHub
+# Git & GitHub
 
-Check if Git is installed
+## Check if Git is installed
 In the terminal type git --version (1.8 or higher preferred)
 If not, download Git [here] (http://git-scm.com/downloads). Then, setup your local Git profile - In the terminal:
-Type git config --global user.name "your-name"
+Type ``git config --global user.name "your-name"``
 Type git config --global user.email "your-email"
 
 To check if Git is already config-ed you can type git config --list
 Create a free GitHub account or login if you already have one
 
-Push your app to GitHub using the command line
+##Push your app to GitHub using the command line
 
 On your GitHub profile click “new repo” screen shot 2013-06-01 at 12 38 50 pm give it a name (example: rails-girls), brief description, choose the “public” repo option, and click “create repository”.
 
@@ -21,27 +21,11 @@ This initializes a git repository in your project
 
 Note: If you’ve already done the Heroku guide, then you’ve already initialized a git repository & you can move on to the next steps.
 
-Next check if a file called READEME.rdoc exists in your railsgirl directory:
-
-dir README.rdoc
-Choose your operating system: Windows | Other
-If the file doesn’t exist, create it by typing:
-
-touch README.rdoc
-
-Or if you use a Windows environment, type the following command instead:
-
-type nul > README.rdoc
-
-COACH: Talk a little about README.rdoc
-
 Then type:
 
 git status
 
 This will list out all the files in your working directory.
-
-COACH: Talk about some of your favorite git commands
 
 Then type:
 
